@@ -144,7 +144,7 @@ slot.html
 
 
 
-OUTPUT
+OUTPUT:
 ![alt text](<Screenshot (42).png>)
 
 
